@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2029-stone-game-ix) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2126-destroying-asteroids](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2126-destroying-asteroids) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
@@ -691,6 +692,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/1927-sum-game) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2075-decode-the-slanted-ciphertext) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2129-capitalize-the-title](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2129-capitalize-the-title) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -941,6 +943,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1871-jump-game-vii](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/1871-jump-game-vii) |
 | [1872-stone-game-viii](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/1872-stone-game-viii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2463-minimum-total-distance-traveled](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2463-minimum-total-distance-traveled) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ShreyanshGolchha01/75DaysLeetCodeChallenge/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
